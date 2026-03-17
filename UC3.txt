@@ -1,0 +1,20 @@
+/**
+ * OOPSBannerApp
+ *
+ * This program prints the word "OOPS" as a banner using
+ * asterisks (*) and spaces. Each character is represented
+ * in a 7-line format with a width of 9 characters.
+ * Each line is constructed using String.join().
+ */
+public class OOPSBannerApp {
+    public static void main(String[] args) {
+
+        System.out.println(String.join(" ", "  *****  ", "  *****  ", " ******  ", "  *****  "));
+        System.out.println(String.join(" ", " *     * ", " *     * ", " *     * ", " *     * "));
+        System.out.println(String.join(" ", " *     * ", " *     * ", " *     * ", " *       "));
+        System.out.println(String.join(" ", " *     * ", " *     * ", " ******  ", "  *****  "));
+        System.out.println(String.join(" ", " *     * ", " *     * ", " *       ", "       * "));
+        System.out.println(String.join(" ", " *     * ", " *     * ", " *       ", " *     * "));
+        System.out.println(String.join(" ", "  *****  ", "  *****  ", " *       ", "  *****  "));
+    }
+}
