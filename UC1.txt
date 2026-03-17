@@ -1,0 +1,11 @@
+/**
+ * OOPSBannerApp
+ * 
+ * This program prints "OOPS" to the console.
+ * It demonstrates a basic Java application with a main method.
+ */
+public class OOPSBannerApp {
+    public static void main(String[] args) {
+        System.out.println("OOPS");
+    }
+}
